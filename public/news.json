@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-09-07T10:58:40.417Z",
+  "generatedAt": "2026-09-14T11:11:21.232Z",
   "items": [
+    {
+      "title": "Apply AI Summit",
+      "link": "https://digital-strategy.ec.europa.eu/en/events/apply-ai-summit",
+      "source": "EU-Kommissionen",
+      "date": "2026-09-07T13:58:15.000Z"
+    },
     {
       "title": "Pitching day: Finalists of the Apply AI Startup Award",
       "link": "https://digital-strategy.ec.europa.eu/en/events/pitching-day-finalists-apply-ai-startup-award",
@@ -30,12 +36,6 @@
       "link": "https://digital-strategy.ec.europa.eu/en/events/ai-powered-robotics-europe-live-demonstrations-and-strategic-debate",
       "source": "EU-Kommissionen",
       "date": "2026-07-24T12:32:37.000Z"
-    },
-    {
-      "title": "Kick-off of new GenAI pilots for public administration & Apply AI stakeholder meeting",
-      "link": "https://digital-strategy.ec.europa.eu/en/events/kick-new-genai-pilots-public-administration-apply-ai-stakeholder-meeting",
-      "source": "EU-Kommissionen",
-      "date": "2026-07-22T14:18:24.000Z"
     },
     {
       "title": "The Scientific Panel of Independent Experts: What Is It And How Does It Work?",
